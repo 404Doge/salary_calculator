@@ -51,7 +51,14 @@ for (int i = 0; i < 3; i++) {
         if (expen > 0) {
             double finexpen = {continue_check(expen)};
             double fintot = {totyearsal-finexpen};
-            std::cout << "Final total: " << fintot << "\n";
+
+
+            if (fintot < 0) {
+                std::cout << "wow you're broke: "<< "$"<< fintot <<"\n";
+            }
+            else {
+                std::cout << "Final total: " << "$"<< fintot << "\n";
+            }
         }
         else if (expen < 0) {
              std::cout << "You silly goose, you can't incur a negative amount" << "\n";

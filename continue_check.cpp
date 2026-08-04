@@ -4,10 +4,10 @@ double continue_check(double x) {
     double totalExpenses = x;
     double expen;
 
-    std::cout << "Current total: " << totalExpenses << "\n";
+    std::cout << "Current total: " << "$" << totalExpenses << "\n";
     std::cout << "Enter next expense (or any non-number to finish): ";
 
-    while (std::cin >> expen) {
+    while (std::cin >> expen) {,
         if (expen < 0) {
             std::cout << "You silly goose, you can't cost a negative number" << "\n";
         } else if (expen == 0) {
@@ -15,7 +15,7 @@ double continue_check(double x) {
             return totalExpenses;
         } else {
             totalExpenses += expen;
-            std::cout << "Current total: " << totalExpenses << "\n";
+            std::cout << "Current total: "<< "$" << totalExpenses << "\n";
         }
         std::cout << "Enter next expense (or any non-number to finish): ";
     }
