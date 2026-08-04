@@ -4,7 +4,7 @@
 
 double percentcalc(double x, double y);
 double valuecalc(double x, double y);
-double continue_check();
+double continue_check(double x);
 // TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 int main() {
 
@@ -49,16 +49,19 @@ for (int i = 0; i < 3; i++) {
         std::cin >> expen;
 
         if (expen > 0) {
-            int continuecheck(expen);
-             }
+            double finexpen = {continue_check(expen)};
+            double fintot = {totyearsal-finexpen};
+            std::cout << "Final total: " << fintot << "\n";
+        }
         else if (expen < 0) {
-             std::cout << "You silly goose, you can't cost a negative number" << "\n";
+             std::cout << "You silly goose, you can't incur a negative amount" << "\n";
              }
         else {
              std::cout << "Okay we're all done here" << "\n";
         }
 
-        std::cout  << "okay we're all done here";
+        std::cout  << "okay we're all done here have a good day"<<"\n";
+
 
     }
     else {
